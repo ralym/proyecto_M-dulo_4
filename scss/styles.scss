@@ -1,0 +1,44 @@
+$color-amarillo: #ffc107;
+$color-rojo: #dc3545;
+$color-verde: #198754;
+$color-oscuro: #212529;
+$color-claro: #f8f9fa;
+
+@mixin bloque-estilizado($margen, $padding, $color-fondo, $color-texto) {
+  margin: $margen;
+  padding: $padding;
+  background-color: $color-fondo;
+  color: $color-texto;
+  border-radius: 1rem;
+  border: 2px solid rgba(0, 0, 0, 0.08);
+}
+
+body {
+  background-color: $color-claro;
+}
+
+.hero-section {
+  min-height: 60vh;
+  background: linear-gradient(135deg, $color-oscuro, lighten($color-verde, 5%));
+}
+
+.card {
+  @include bloque-estilizado(0, 1.25rem, white, $color-oscuro);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.08);
+}
+
+.modal-content {
+  border-top: 5px solid $color-amarillo;
+}
+
+.btn-warning {
+  border-color: darken($color-amarillo, 8%);
+}
+
+.btn-danger {
+  border-color: darken($color-rojo, 8%);
+}
+
+.btn-success {
+  border-color: darken($color-verde, 8%);
+}

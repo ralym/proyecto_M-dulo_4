@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto Módulo 4 - Bootstrap, jQuery, Sass y NPM</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <a class="navbar-brand" href="#">Módulo 4</a>
+  </nav>
+
+  <header class="hero-section text-white text-center d-flex align-items-center">
+    <div class="container py-5">
+      <h1 class="display-4 font-weight-bold mb-3">Proyecto de evaluación - Módulo 4</h1>
+      <p class="lead mb-4">Bootstrap + jQuery + Sass + Scripts de NPM + salida a producción</p>
+      <button id="btnAbrirModal" type="button" class="btn btn-warning btn-lg" data-toggle="modal" data-target="#promoModal">
+        Abrir modal de promoción
+      </button>
+    </div>
+  </header>
+
+  <main class="container my-5">
+    <div class="row">
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Eventos del modal</h5>
+            <p class="card-text">Se registran en consola los eventos <code>show</code>, <code>shown</code>, <code>hide</code> y <code>hidden</code> del modal.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Cambio de estado del botón</h5>
+            <p class="card-text">El botón se deshabilita y cambia de color al abrir el modal; al cerrarlo vuelve a su estado original.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Sass y build</h5>
+            <p class="card-text">El proyecto incluye variables, mixin, archivo CSS compilado, script <code>scss</code> y carpeta <code>distro</code>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div class="modal fade" id="promoModal" tabindex="-1" aria-labelledby="promoModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-success text-white">
+          <h5 class="modal-title" id="promoModalLabel">Promoción especial</h5>
+          <button type="button" class="close text-white" data-dismiss="modal" aria-label="Cerrar">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <p>Este modal fue preparado para demostrar el uso de eventos de Bootstrap con jQuery y Javascript.</p>
+          <ul>
+            <li>show.bs.modal</li>
+            <li>shown.bs.modal</li>
+            <li>hide.bs.modal</li>
+            <li>hidden.bs.modal</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+          <button type="button" class="btn btn-success">Aceptar promoción</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-dark text-white text-center py-3">
+    <small>Proyecto listo para evaluación por pares - Módulo 4</small>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

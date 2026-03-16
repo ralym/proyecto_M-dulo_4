@@ -1,0 +1,15 @@
+{
+  "name": "proyecto-modulo-4",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Proyecto del Módulo 4 con Bootstrap, jQuery, Sass y scripts de NPM.",
+  "scripts": {
+    "scss": "sass scss/styles.scss css/styles.css",
+    "build": "npm run scss && shx rm -rf distro && shx mkdir -p distro/css distro/js && shx cp index.html distro/index.html && shx cp css/styles.css distro/css/styles.css && shx cp js/app.js distro/js/app.js",
+    "start": "npx serve ."
+  },
+  "devDependencies": {
+    "sass": "^1.86.0",
+    "shx": "^0.3.4"
+  }
+}

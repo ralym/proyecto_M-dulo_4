@@ -1,0 +1,34 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.hero-section {
+  min-height: 60vh;
+  background: linear-gradient(135deg, #212529, #1f9d64);
+}
+
+.card {
+  margin: 0;
+  padding: 1.25rem;
+  background-color: white;
+  color: #212529;
+  border-radius: 1rem;
+  border: 2px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.08);
+}
+
+.modal-content {
+  border-top: 5px solid #ffc107;
+}
+
+.btn-warning {
+  border-color: #d39e00;
+}
+
+.btn-danger {
+  border-color: #bd2130;
+}
+
+.btn-success {
+  border-color: #146c43;
+}
